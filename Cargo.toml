@@ -1,0 +1,10 @@
+[package]
+name = "option_assembler"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "option_assembler"
+path = "src/main.rs"
