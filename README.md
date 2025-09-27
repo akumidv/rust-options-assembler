@@ -2,6 +2,8 @@
 
 Option assembler is connected in developing goals with python [option_assembler](https://github.com/akumidv/options_assembler) project
 
+**NB Early stage of developint, none of functional are ready**
+
 ## Books as base (folder srd/demo)
 
 * Carlos Oliveira. Options and Derivatives Programming in C++. Algorithms and Programming Techniques for the Financial Industry - 2016.
